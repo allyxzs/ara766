@@ -1,0 +1,32 @@
+{
+  "nome": "Novo TTL de cache (60s → 300s)",
+  "hipotese": "TTL maior reduz a latência média sem estourar erro nem CPU",
+  "metrica": "latência média",
+  "unidade": "ms",
+  "referencia": "2026-12-15",
+  "menorMelhor": true,
+  "controle": {
+    "n": 320,
+    "media": 182.4,
+    "desvio": 64.0
+  },
+  "tratamento": {
+    "n": 310,
+    "media": 164.2,
+    "desvio": 58.5
+  },
+  "guardrails": [
+    {
+      "nome": "taxa de erro (%)",
+      "controle": 0.42,
+      "tratamento": 0.45,
+      "limiteVariacaoPct": 10.0
+    },
+    {
+      "nome": "CPU (%)",
+      "controle": 61.0,
+      "tratamento": 58.0,
+      "limiteVariacaoPct": 5.0
+    }
+  ]
+}
