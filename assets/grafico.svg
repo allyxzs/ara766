@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="430" viewBox="0 0 720 430">
+<rect width="720" height="430" fill="#f4f1e4"/>
+<text x="360" y="42" text-anchor="middle" font-family="Verdana,sans-serif" font-size="22" font-weight="bold" fill="#243b2a">Novo TTL de cache (60s → 300s)</text>
+<text x="360" y="68" text-anchor="middle" font-family="Verdana,sans-serif" font-size="15" fill="#5b6b5b">latência média — média com bigodes de IC95</text>
+<g font-family="Verdana,sans-serif">
+<rect x="150" y="108.5" width="140" height="221.5" fill="#b08968"/><line x1="220" y1="100.0" x2="220" y2="117.0" stroke="#3b2f2f" stroke-width="3"/><line x1="194" y1="100.0" x2="246" y2="100.0" stroke="#3b2f2f" stroke-width="3"/><line x1="194" y1="117.0" x2="246" y2="117.0" stroke="#3b2f2f" stroke-width="3"/><text x="220" y="88.0" text-anchor="middle" font-size="19" font-weight="bold" fill="#243b2a">182.4 ms</text><text x="220" y="358.0" text-anchor="middle" font-size="17" font-weight="bold" fill="#243b2a">A · controle</text><text x="220" y="380.0" text-anchor="middle" font-size="14" fill="#5b6b5b">n = 320</text>
+<rect x="430" y="130.6" width="140" height="199.4" fill="#4c956c"/><line x1="500" y1="122.7" x2="500" y2="138.5" stroke="#3b2f2f" stroke-width="3"/><line x1="474" y1="122.7" x2="526" y2="122.7" stroke="#3b2f2f" stroke-width="3"/><line x1="474" y1="138.5" x2="526" y2="138.5" stroke="#3b2f2f" stroke-width="3"/><text x="500" y="110.7" text-anchor="middle" font-size="19" font-weight="bold" fill="#243b2a">164.2 ms</text><text x="500" y="358.0" text-anchor="middle" font-size="17" font-weight="bold" fill="#243b2a">B · tratamento</text><text x="500" y="380.0" text-anchor="middle" font-size="14" fill="#5b6b5b">n = 310</text>
+</g>
+<line x1="90" y1="330.0" x2="630" y2="330.0" stroke="#6b4f35" stroke-width="4"/>
+<text x="360" y="412" text-anchor="middle" font-family="Verdana,sans-serif" font-size="16" font-weight="bold" fill="#243b2a">efeito -18.2 ms (-10.0%) · p = 0.0001934 · decisão: adotar</text>
+</svg>
